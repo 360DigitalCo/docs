@@ -1,0 +1,113 @@
+{
+  "projectType": "saas",
+  "projectName": "360 Search",
+  "projectDescription": "360 is a private, multi-tool browser and search platform that combines search, AI assistant, news, weather, games, productivity apps, and real-time data in one organized interface — no tabs required.",
+  "theme": "almond",
+  "primaryColor": "#6088b4",
+  "lightColor": "#3d4763",
+  "darkColor": "#d8d7d4",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/search",
+              "features/ai-assistant",
+              "features/news",
+              "features/weather-stocks"
+            ]
+          },
+          {
+            "group": "Tools & Apps",
+            "pages": [
+              "tools/productivity-apps",
+              "tools/games",
+              "tools/translator",
+              "tools/url-shortener"
+            ]
+          },
+          {
+            "group": "Customization",
+            "pages": [
+              "customization/themes",
+              "customization/settings"
+            ]
+          },
+          {
+            "group": "Account & Privacy",
+            "pages": [
+              "account/accounts",
+              "account/privacy"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq",
+              "help/contact"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Downloads",
+        "groups": [
+          {
+            "group": "Desktop App",
+            "pages": [
+              "downloads/windows",
+              "downloads/linux"
+            ]
+          },
+          {
+            "group": "Browser Extension",
+            "pages": [
+              "downloads/extension"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Private search engine with no ad profiles or data selling",
+    "Built-in AI assistant with conversation history and file uploads",
+    "Real-time global chat with communities, DMs, and moderation",
+    "Live news feed across multiple categories",
+    "Live weather with interactive map view",
+    "Real-time stock and crypto quotes",
+    "Translator supporting 80+ languages",
+    "URL shortener",
+    "Built-in games (Space Glider, StarBlasted, NYC Dream, and more)",
+    "Productivity suite: 360Notes, 360Do, 360Docs, 360Draw, 360Music, 360Mail, 360Vids",
+    "6 color themes, dark mode, and custom cursor styles",
+    "Desktop app for Windows and Linux (Electron)",
+    "Browser extension (Chrome new-tab override)",
+    "360Zone essay and math helper"
+  ],
+  "publicApiSurface": [
+    "Search: https://360-search.com/search",
+    "AI Assistant: https://360-search.com/ai",
+    "Chat: https://360-search.com/chat",
+    "News: https://360-search.com/news",
+    "Weather: https://360-search.com/weather",
+    "Stocks: https://360-search.com/stocks",
+    "Translator: https://360-search.com/translator",
+    "URL Shortener: https://360-search.com/url-shortener",
+    "Games: https://360-search.com/games",
+    "Apps: https://360-search.com/apps",
+    "Settings: https://360-search.com/settings",
+    "Account: https://360-search.com/accounts"
+  ]
+}

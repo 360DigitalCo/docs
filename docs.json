@@ -1,0 +1,99 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "360",
+  "theme": "almond",
+  "favicon": {
+    "light": "https://raw.githubusercontent.com/360DigitalCo/360/refs/heads/master/favicon-32x32.png",
+    "dark": "https://raw.githubusercontent.com/360DigitalCo/360/refs/heads/master/favicon-32x32.png"
+  },
+  "colors": {
+    "primary": "#6088b4",
+    "light": "#3d4763",
+    "dark": "#d8d7d4"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/360DigitalCo/360"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/search",
+              "features/ai-assistant",
+              "features/news",
+              "features/weather-stocks"
+            ]
+          },
+          {
+            "group": "Tools & Apps",
+            "pages": [
+              "tools/productivity-apps",
+              "tools/games",
+              "tools/translator",
+              "tools/url-shortener"
+            ]
+          },
+          {
+            "group": "Customization",
+            "pages": [
+              "customization/themes",
+              "customization/settings"
+            ]
+          },
+          {
+            "group": "Account & Privacy",
+            "pages": [
+              "account/accounts",
+              "account/privacy"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq",
+              "help/contact"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Downloads",
+        "groups": [
+          {
+            "group": "Desktop App",
+            "pages": [
+              "downloads/windows",
+              "downloads/linux"
+            ]
+          },
+          {
+            "group": "Browser Extension",
+            "pages": [
+              "downloads/extension"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "socials": {
+      "instagram": "https://instagram.com/@_360search"
+    }
+  }
+}
