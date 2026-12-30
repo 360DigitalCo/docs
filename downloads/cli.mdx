@@ -1,0 +1,73 @@
+---
+title: "Install 360 CLI"
+sidebarTitle: "CLI"
+description: "Install the 360 terminal client from its APT repository and use native terminal chat."
+---
+
+360 CLI provides terminal access to selected 360 services. Its APT repository is hosted separately from the 360 desktop downloads.
+
+## Requirements
+
+The published package is designed for Debian-based Linux systems with:
+
+- Bash.
+- curl.
+- Python 3.
+- APT and the standard Debian package tools.
+
+The CLI is not the same application as the 360 Windows, macOS, or Linux desktop app.
+
+## Install
+
+Run the repository installer:
+
+~~~bash
+curl -fsSL https://cli.360-search.com/apt/install-repository.sh | sudo bash
+~~~
+
+The installer configures the 360 CLI APT source and installs the package. Then open the client:
+
+~~~bash
+360
+~~~
+
+You can also run individual commands such as:
+
+~~~bash
+360 search privacy
+360 weather London
+360 chat
+~~~
+
+## Native Chat
+
+1. Run <code>360 login</code> and sign in.
+2. Run <code>360 chat</code>.
+3. Choose the public <code>#general</code> room, a channel in a server you joined, or an existing direct message.
+4. Enter <code>:dm USERNAME</code> to start a direct message.
+5. Enter <code>:discover</code> to discover public servers.
+
+The terminal client receives message updates while it is running. It stores a refresh token in <code>~/.config/360-cli/chat-session.json</code> with user-only file permissions; it does not store your password. Run <code>360 logout</code> to revoke the local session.
+
+The terminal client does not currently provide file uploads, voice notes, reactions, or moderation controls. Use the website for those features.
+
+## Update
+
+Use APT to update the package when a newer version is published:
+
+~~~bash
+sudo apt update
+sudo apt install --only-upgrade 360-cli
+~~~
+
+## Uninstall
+
+The hosted repository provides an uninstall script:
+
+~~~bash
+curl -fsSL https://cli.360-search.com/apt/uninstall.sh | sudo bash
+~~~
+
+Review the script before running it, as you should with any remote shell installer.
+
+For the source code and full command list, visit the [360-CLI repository](https://github.com/360DigitalCo/360-CLI).

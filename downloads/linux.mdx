@@ -1,61 +1,30 @@
 ---
-title: "360 Search Linux App: Install on Ubuntu and Debian Systems"
+title: "Download 360 for Linux"
 sidebarTitle: "Linux"
-description: "Get 360 Search for Linux — download the .deb package and install it on Ubuntu, Debian, Zorin OS, Linux Mint, or Pop!_OS in just a few steps."
+description: "Choose the V.4.0 Linux desktop archive for x86-64 or ARM64 systems."
 ---
 
-The 360 Search Linux desktop app is packaged as a `.deb` file, making it straightforward to install on Ubuntu and any Ubuntu/Debian-based distribution. You get the full 360 Search experience — private search, AI, weather, news, and more — running natively in its own window, outside of any browser.
+The V.4.0 release includes Linux desktop archives for two architectures.
 
-## Supported Distributions
+## Choose your architecture
 
-- Ubuntu
-- Debian
-- Zorin OS
-- Linux Mint
-- Pop!\_OS
+- **x86-64:** [360-linux-x86_64.v4.zip](https://github.com/360DigitalCo/360/releases/download/V.4.0/360-linux-x86_64.v4.zip)
+- **ARM64 / aarch64:** [360-linux-aarch64.v4.zip](https://github.com/360DigitalCo/360/releases/download/V.4.0/360-linux-aarch64.v4.zip)
 
-## Current Version
+Open the [V.4.0 release page](https://github.com/360DigitalCo/360/releases/tag/V.4.0) to see all packages and release notes.
 
-**2.0.3**
+## Install
 
-## Installation Steps
+1. Identify your system architecture.
+2. Download the matching archive.
+3. Extract the archive.
+4. Read the included instructions and install the package provided for your distribution.
+5. Launch 360 from the installed application or the method described in the included instructions.
 
-<Steps>
-  <Step title="Go to GitHub Releases">
-    Open your browser and navigate to [https://github.com/360-By-360Digital/360/releases](https://github.com/360-By-360Digital/360/releases).
-  </Step>
-  <Step title="Download the .deb package">
-    Download `360-desktop_2.0.3_amd64.deb` from the Releases page.
-  </Step>
-  <Step title="Install with dpkg">
-    Open a terminal in the directory where you downloaded the file and run:
+The archive is not a universal package for every Linux distribution. Follow the files and package format included for your architecture.
 
-    ```bash
-    sudo apt update
-    sudo dpkg -i 360-desktop_2.0.3_amd64.deb
-    ```
+## Troubleshooting
 
-    <Note>
-      If `dpkg` reports dependency errors during installation, run `sudo apt install -f` to automatically resolve and install any missing dependencies, then retry.
-    </Note>
-  </Step>
-  <Step title="(Optional) Install with gdebi for a graphical install">
-    If you prefer a double-click graphical install, install `gdebi` first:
-
-    ```bash
-    sudo apt install gdebi -y
-    ```
-
-    Then double-click the downloaded `.deb` file in your file manager to install through the gdebi GUI.
-  </Step>
-</Steps>
-
-## Updating
-
-To update to a newer version, download the new `.deb` package from [GitHub Releases](https://github.com/360-By-360Digital/360/releases) and run the same install command:
-
-```bash
-sudo dpkg -i 360-desktop_<new-version>_amd64.deb
-```
-
-Replace `<new-version>` with the version number of the release you downloaded. Running `dpkg -i` over an existing installation upgrades it in place.
+- Make sure you downloaded the correct architecture.
+- If an archive does not extract, download it again from GitHub.
+- If the application cannot launch, review the package instructions and confirm that the required system libraries are available.

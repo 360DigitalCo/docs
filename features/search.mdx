@@ -1,63 +1,50 @@
 ---
-title: "360 Search: Fast, Private Web Search With No Tracking"
+title: "Search the web with 360"
 sidebarTitle: "Search"
-description: "360 Search gives you fast, private web search results with no ad profiles, no data selling, and no sponsored bias — all in one clean interface."
+description: "Use 360's metasearch experience, combined results, local index, and built-in page viewer."
 ---
 
-Every time you search on Google, Bing, or even DuckDuckGo, your query is logged, tied to a profile, and used to sell ads. 360 Search works differently. Your searches are never stored, never sold, and never used to build a profile about you. Even DuckDuckGo has a deal with Microsoft that quietly passes data along. 360 has no such arrangement. You get clean, aggregated results from multiple underlying sources without any of those sources knowing it was you who asked.
+360 Search combines results from multiple search sources with pages from 360's own crawled index. The goal is to give you one place to search instead of requiring you to repeat the same query across several engines.
 
-## How search works
+Open [360 Search](https://360-search.com/search) and enter a query in the search field.
 
-Type your query into the search bar on [360-search.com](https://360-search.com), then press **Enter** or click the **Search** button. Results load instantly and come from multiple aggregated sources, not a single engine's curated view.
+## How results are assembled
+
+The search experience combines several kinds of relevance signals:
+
+- Results from multiple search providers.
+- Pages discovered and indexed by 360.
+- Full-text relevance and vector-similarity signals.
+- Page-authority signals used to help order relevant pages.
+
+The search service brings those sources together in one results experience. The precise sources and ranking behavior can change as the service evolves.
+
+## Open a result
+
+Select a result title to visit its original website. Where supported, use the 360 page viewer to open the page through the platform's viewing service instead of navigating directly from your browser.
 
 <Note>
-  The search bar **is** the homepage. There's no clutter, no promoted stories, and no personalized recommendations pushed at you before you even type. Just a clean interface ready for your next query.
+  The page viewer changes how a supported destination receives the connection. It does not make your activity invisible to 360 or to the external services involved in processing the request. It is not a substitute for end-to-end privacy or a guarantee of anonymity.
 </Note>
 
-## Safe Search
+## Search privacy
 
-Safe Search is **on by default** and set to **Strict**, which filters explicit content from your results automatically. You can find the Safe Search control directly on the search results page.
+360's policy is not to sell personal data or use search activity to build advertising profiles. Search is still a service that processes requests, and its underlying providers and infrastructure may handle query data to return results.
 
-## What you get in results
+For a fuller explanation of service providers, account data, and privacy boundaries, read [Privacy at 360](/account/privacy).
 
-360 Search aggregates results across multiple sources without identifying you to any of them. What you'll never see in your results:
+## Tips
 
-- Sponsored or paid-placement results mixed into organic rankings
-- Tracking pixels that report back to advertisers
-- Results biased toward an engine's own products or services
-- A profile being built from your search history
+- Use a specific phrase when you need a narrow result set.
+- Add a product name, location, or date when those details matter.
+- Open the original source when you need to confirm a statement or inspect the full context.
+- Compare more than one result for important decisions.
 
 <CardGroup cols={2}>
-  <Card title="No Ads" icon="ban">
-    Zero sponsored results. Every result you see earned its place organically.
+  <Card title="AI assistant" icon="brain-circuit" href="/features/ai-assistant">
+    Ask follow-up questions or analyze files with 360 AI.
   </Card>
-
-  <Card title="No Tracking" icon="eye-slash">
-    No tracking pixels, no fingerprinting, no session logging tied to you.
-  </Card>
-
-  <Card title="No Profiling" icon="user-slash">
-    Your queries are never stored or used to build an ad profile.
-  </Card>
-
-  <Card title="Multi-Source" icon="layer-group">
-    Results aggregated from multiple sources for broader, unbiased coverage.
+  <Card title="News" icon="newspaper" href="/features/news">
+    Browse feeds and headlines separately from general web search.
   </Card>
 </CardGroup>
-
-## Make 360 your default search engine
-
-The most effective way to keep your searches private is to make 360 your everyday search engine. Here are two ways to do that:
-
-<Steps>
-  <Step title="Set as browser homepage">
-    Go to your browser's settings and set `https://360-search.com` as your homepage and new-tab page. Every new tab opens straight to the 360 search bar.
-  </Step>
-  <Step title="Install the desktop app">
-    Download the 360 desktop app for Windows or Linux from the [Releases page](https://github.com/360-By-360Digital/360/releases). The app gives you a standalone search experience outside of any browser.
-  </Step>
-</Steps>
-
-<Tip>
-  Using the desktop app is the most private option. Searching inside another browser, even a privacy-focused one, still exposes your activity to that browser. The 360 app removes that middleman.
-</Tip>

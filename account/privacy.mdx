@@ -1,53 +1,61 @@
 ---
-title: "Privacy at 360 Search: No Ads, No Profiles, No Selling"
+title: "Privacy, data, and security in 360"
 sidebarTitle: "Privacy"
-description: "360 Search never builds ad profiles or sells your data. Learn what information is collected, how it is used, and how to exercise your privacy rights."
+description: "Understand 360's privacy commitments, account data, external providers, storage, and security boundaries."
 ---
 
-Privacy is not a feature bolt-on at 360. It is the core reason 360 exists. Most search engines generate revenue by building detailed profiles of your behavior and selling access to advertisers. 360 does not. There are no ads, no tracking for commercial purposes, and no data brokers involved. What you search for is your business.
+360's published privacy commitments include not selling personal data and not building advertising profiles from user activity. The platform is open source, and its source code can be reviewed in the [360 repository](https://github.com/360DigitalCo/360).
 
-## What 360 does NOT do
+Privacy depends on how a feature works. Some parts of 360 use 360-operated services, and some rely on external search, AI, mapping, email, weather, or media providers.
 
-360 makes the following commitments to every user:
+## What 360 says it does not do
 
-- **Build advertising profiles** -- 360 never creates a profile of your interests, habits, or identity for advertising purposes
-- **Sell data to third parties** -- Your personal data is never sold to any third-party company, data broker, or advertiser
-- **Share data with advertisers** -- No advertiser ever receives information about you or your activity on 360
-- **Serve targeted ads** -- There are no advertisements of any kind on 360 Search
+360's policy states that it does not:
 
-## What data is collected
+- Sell personal data to advertisers or data brokers.
+- Build advertising profiles from account activity.
+- Use targeted advertising as the business model for the platform.
 
-360 collects the minimum amount of data necessary to operate the service:
+These commitments do not mean that no technical data is processed or that every feature is self-hosted.
 
-**Information you provide** If you create an account, 360 stores your email address, username, and a hashed version of your password. Your password is never stored in plaintext and is never visible to the 360 team. If you sign in via GitHub or Google, 360 receives only your name, email address, and profile picture — never your password. If you use the chat feature, messages you send are stored as part of the chat service.
+## Information used to operate the service
 
-**Information collected automatically** When you use 360, certain technical data is collected automatically, including your IP address, device information, browser type and settings, and usage data such as pages visited and actions taken. Cookies and similar technologies are used to keep you signed in, remember your preferences, and improve site performance. You can disable cookies in your browser settings.
+Depending on the features you use, 360 may process:
 
-**How this data is used** 360 uses this information to provide and improve its services, authenticate users, personalise your experience, maintain security, prevent abuse, and respond to support requests. Usage data is also analysed in aggregate to understand how the platform performs. 360 does not use any of this data to serve you advertisements.
+- Account information that you provide, such as an email address, username, and profile details.
+- Content you submit, such as chat messages, AI prompts, files, emails, or app content.
+- Technical information needed to operate the service, maintain sessions, prevent abuse, and troubleshoot problems.
+- Preferences and settings stored locally or associated with your account.
 
-## How data is shared
+Read the full [360 Privacy Policy](https://360-search.com/privacypolicy) for the current legal explanation of data practices and user rights.
 
-360 may share information with service providers that help operate core features, and with legal authorities if required by law. Analytics tools are used to understand usage patterns in aggregate. **360 does not share your data with advertisers.**
+## External service providers
 
-## Data storage and security
+Some features send requests to third-party services. Examples include model providers used by AI, providers that supply search results, mapping and place data, weather services, email delivery infrastructure, and media storage or delivery services.
 
-All data is stored using trusted, encrypted third-party infrastructure. Industry-standard security practices including encryption and access controls are in place. No system is 100% secure, but 360 works to protect your information at every layer.
+The provider involved depends on the feature, settings, and request. A provider may process information under its own terms and privacy policy. Review the provider's policy before using a feature with sensitive content.
 
-## Your rights
+## Storage and account security
 
-You have meaningful control over your data at all times:
+360's V.4.0 release notes describe encryption in transit and at rest and the use of database access controls such as Row Level Security for account data. These protections help secure stored data and connections, but they do not make every feature end-to-end encrypted.
 
-- **Access your data** -- Request to see what information 360 holds about you
-- **Update or correct your data** -- Update your account details at any time from your profile
-- **Request a copy of your data** -- Ask for a portable copy of your data
-- **Delete your account** -- Delete your account at any time, which removes your stored data from 360's systems
+Use a unique password, keep your account recovery methods secure, and do not upload access tokens, private keys, or other secrets to general-purpose tools.
 
-To exercise any of these rights, contact the team at [help@360-search.com](mailto:help@360-search.com).
+## Chat encryption
 
-## Children's privacy
+Chat messages are stored to support delivery and conversation history. The service uses encryption in transit and at rest. **End-to-end encryption is not active**, so do not assume message content is readable only by the conversation participants.
 
-360 Search is not intended for children under the age of 7. 360 does not knowingly collect personal information from children, and does not encourage parents to have their children use the platform. If you believe a child has provided personal information to 360, please contact us at [help@360-search.com](mailto:help@360-search.com) so we can remove it promptly.
+## Search page viewer
 
-<Info>
-  This page summarises 360's privacy practices. For the full, legally binding Privacy Policy, visit [360-search.com/privacypolicy](https://360-search.com/privacypolicy).
-</Info>
+The built-in viewer can route supported page requests through 360's viewing service rather than making a direct browser request to the destination. This can limit some information exposed by a direct connection, but it does not hide your activity from 360 or every service involved. It is not a guarantee of anonymity.
+
+## Your choices and requests
+
+You can:
+
+- Review the settings and permissions exposed by the feature you use.
+- Change supported account and appearance preferences.
+- Request access to or a copy of your data.
+- Request correction or deletion through the support contact listed in the privacy policy.
+
+For legal rights, data-retention details, and the authoritative description of current practices, use the live [Privacy Policy](https://360-search.com/privacypolicy). This guide is a practical overview, not a replacement for that policy.

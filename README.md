@@ -1,55 +1,40 @@
-# Mintlify Starter Kit
+# 360 Documentation
 
-Use the starter kit to get your docs deployed and ready to customize.
+The public documentation for [360](https://360-search.com), built with [Mintlify](https://mintlify.com).
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+These guides cover the 360 web platform, its apps and tools, account and privacy behavior, and the available desktop, Android, Orbit, CLI, and browser-extension downloads.
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+## Local preview
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
+Install the Mintlify CLI:
 
-## AI-assisted writing
+~~~bash
+npm install --global mint
+~~~
 
-Set up your AI coding tool to work with Mintlify:
+From the repository root, start the local documentation server:
 
-```bash
-npx skills add https://mintlify.com/docs
-```
-
-This command installs Mintlify's documentation skill for your configured AI tools like Claude Code, Cursor, Windsurf, and others. The skill includes component reference, writing standards, and workflow guidance.
-
-See the [AI tools guides](/ai-tools) for tool-specific setup.
-
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
-npm i -g mint
-```
-
-Run the following command at the root of your documentation, where your `docs.json` is located:
-
-```
+~~~bash
 mint dev
-```
+~~~
 
-View your local preview at `http://localhost:3000`.
+Open the local preview at http://localhost:3000.
 
-## Publishing changes
+## Repository structure
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
+- <code>index.mdx</code>, <code>quickstart.mdx</code>, and <code>installation.mdx</code>: overview and onboarding.
+- <code>features/</code>: the main 360 experience.
+- <code>tools/</code>: apps and utilities inside 360.
+- <code>customization/</code>: appearance and interface preferences.
+- <code>account/</code>: account and privacy guides.
+- <code>downloads/</code>: platform-specific installation instructions.
+- <code>help/</code>: common questions and support.
+- <code>docs.json</code>: Mintlify theme and navigation configuration.
 
-## Need help?
+## Content standard
 
-### Troubleshooting
+The V.4.0 release is the baseline reference for this documentation. The pages are written as ongoing product guides rather than release notes. When updating a page, verify behavior against the current 360 implementation and avoid carrying forward obsolete versions, links, features, or privacy claims.
 
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
+## Publishing
 
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
+The default branch is <code>main</code>. When the Mintlify GitHub App is connected to this repository, changes pushed to the default branch are deployed by Mintlify. Use the Mintlify dashboard to verify the connected repository and deployment status.

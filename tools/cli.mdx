@@ -1,0 +1,50 @@
+---
+title: "Use 360 from the terminal"
+sidebarTitle: "360 CLI"
+description: "Run 360 search, AI, utilities, account actions, and native terminal chat from a command line."
+---
+
+360 CLI brings selected 360 services into a terminal. The client is maintained in the [360-CLI repository](https://github.com/360DigitalCo/360-CLI) and has its own installation and release process.
+
+For supported Debian-based Linux systems, see the [CLI installation guide](/downloads/cli).
+
+## Commands
+
+The current command set includes:
+
+| Command | Purpose |
+|---|---|
+| <code>360 search QUERY</code> | Search the web. |
+| <code>360 ai PROMPT</code> | Send a prompt to 360 AI. |
+| <code>360 weather CITY</code> | Look up weather for a city. |
+| <code>360 news</code> | Browse news. |
+| <code>360 stocks TICKER</code> | Look up a stock or crypto symbol. |
+| <code>360 translate TEXT</code> | Translate text. |
+| <code>360 shorten URL</code> | Shorten a link. |
+| <code>360 define WORD</code> | Look up a dictionary definition. |
+| <code>360 convert VALUE FROM TO</code> | Convert supported measurement units. |
+| <code>360 net</code> | Run network diagnostics. |
+| <code>360 repo</code> | View 360 GitHub repository information. |
+| <code>360 login</code> / <code>360 logout</code> | Sign in or sign out. |
+| <code>360 chat</code> | Open the native terminal chat client. |
+| <code>360 history</code> | Review local CLI search history. |
+| <code>360 status</code> | View client status. |
+| <code>360 settings</code> | Configure CLI presentation and behavior. |
+| <code>360 offline</code> | Toggle the CLI's offline mode. |
+
+Commands and options can evolve. Use the CLI's built-in help or the repository README for the current syntax.
+
+## Native terminal chat
+
+The Chat menu and <code>360 chat</code> open a terminal client that connects to the same 360 account and chat rooms used by the website.
+
+1. Run <code>360 login</code> and complete sign-in.
+2. Run <code>360 chat</code>.
+3. Open the public <code>#general</code> room, a channel in a server you have joined, or an existing direct message.
+4. Use <code>:dm USERNAME</code> to start a direct message.
+5. Use <code>:discover</code> to find public servers.
+6. Keep the client open to receive live updates.
+
+The CLI stores a refresh token in the user's configuration directory at <code>~/.config/360-cli/chat-session.json</code> with user-only file permissions. It does not save the account password. Use <code>360 logout</code> to revoke the local session.
+
+The terminal chat client polls for new messages while it is open. File uploads, voice notes, reactions, and moderation controls remain available through the website and are not part of the terminal client's current feature set.

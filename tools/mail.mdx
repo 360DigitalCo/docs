@@ -1,0 +1,43 @@
+---
+title: "Manage email with 360Mail"
+sidebarTitle: "360Mail"
+description: "Navigate your mailbox, organize messages, compose and reply, manage drafts and attachments, and understand mail encryption."
+---
+
+360Mail is the email workspace inside 360. Open it from the Apps directory or visit [360Mail](https://360-search.com/360mail). Mailbox and address availability are controlled by the mail service; follow the claim or account instructions shown in the app.
+
+## Navigate your mailbox
+
+Use the mailbox navigation to open available folders and categories. Select a message to read it, then use the message actions to organize, archive, delete, or respond to it where those controls are available.
+
+360Mail can group related messages into threaded conversations. Open a thread to follow the original message and its replies together.
+
+## Compose and reply
+
+Open the compose control to write a message. Enter the recipient, subject, and body, then review the message before sending. Use the reply or reply-all controls on an existing message to continue the conversation.
+
+The compose workspace supports local draft handling. Wait for the draft state to update before closing the compose window or navigating away. Avoid clicking **Send** repeatedly while a message is still being submitted.
+
+## Manage attachments
+
+Add supported files using the attachment control. Review the attachment list before sending to make sure the intended files are included. The mail service uses private attachment storage for supported attachments; availability and file-size limits are determined by the interface.
+
+## Read HTML email safely
+
+360Mail sanitizes incoming HTML before displaying it. This reduces the risk from unsafe markup, but it does not make links or attachments from unknown senders trustworthy.
+
+Where available, message details can show sender authentication results such as SPF, DKIM, and DMARC. These results provide technical signals about email authentication; they do not prove that a sender or message is safe.
+
+## Email encryption
+
+360Mail includes client-side encryption for supported 360Mail-to-360Mail messages. The client uses a hybrid encryption design: message content is encrypted with AES-GCM, and the content key is wrapped with the recipient's RSA public key. The private key is retained by the user's client rather than uploaded as a plaintext private key.
+
+This protection does not apply to every delivery path. Messages sent through external SMTP must be available in plaintext to the mail-delivery system for delivery. Do not assume that every email, attachment, or recipient route has end-to-end encryption. Check the encryption status shown by the app.
+
+## Scheduled sending
+
+Where the scheduling controls are available, choose a send date and time, review the schedule, and submit it. Scheduling and delivery depend on the mail service and the recipient's mail system.
+
+<Warning>
+  Email is not a safe place to send passwords, recovery codes, or private keys. Verify recipients before sending sensitive material, and treat unexpected links and attachments with care.
+</Warning>

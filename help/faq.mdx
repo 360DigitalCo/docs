@@ -1,58 +1,47 @@
 ---
-title: "360 Search FAQ: Privacy, Accounts, Desktop Apps, and More"
+title: "Frequently asked questions"
 sidebarTitle: "FAQ"
-description: "Answers to common questions about 360 Search — privacy, accounts, the desktop app, supported platforms, chat safety, and how search works."
+description: "Answers about 360 accounts, search, AI, chat, privacy, desktop and Android installation, and the app suite."
 ---
 
-Here are answers to the most common questions people ask about 360 Search. If you don't find what you're looking for, reach out to the team at [help@360-search.com](mailto:help@360-search.com).
-
 <AccordionGroup>
-  <Accordion title="Is 360 Search really private?">
-    Yes. 360 never builds advertising profiles, never sells your data, and never serves targeted ads. Search is powered by [SearXNG](https://searxng.org), an open-source meta-search engine that aggregates results without identifying you to individual search providers. What you search for stays between you and 360.
-  </Accordion>
-
   <Accordion title="Do I need an account to use 360?">
-    No — an account is completely optional. You can use search, the AI assistant, weather, the translator, stocks, and most other tools without signing up. An account is only required if you want to sync your preferences, AI conversation history, and 360Notes across multiple devices.
+    No. You can open the website and use Search without signing in. An account is useful for features that save conversations, preferences, or app content to your profile. Some communication and account-backed actions require sign-in.
   </Accordion>
-
-  <Accordion title="How is 360 different from DuckDuckGo?">
-    DuckDuckGo has a search syndication agreement with Microsoft, meaning Bing powers a portion of its results and Microsoft has some visibility into searches. 360 has no such arrangement. 360 is fully open source, powered by SearXNG, and has no commercial deals with any search engine or ad network.
+  <Accordion title="Where can I download 360?">
+    Use the [360 downloads page](https://360-search.com/download) or the [V.4.0 GitHub release](https://github.com/360DigitalCo/360/releases/tag/V.4.0). Platform-specific instructions are available in the Downloads tab of this documentation.
   </Accordion>
-
-  <Accordion title="Is there a mobile app?">
-    An Android app for 360 is coming soon and will be available on the **Samsung Galaxy Store**. In the meantime, the web version at [360-search.com](https://360-search.com) works well on mobile browsers on both Android and iOS — just add it to your home screen for an app-like experience.
+  <Accordion title="Which desktop platforms are supported?">
+    The V.4.0 release includes desktop packages for Windows, macOS Intel and Apple Silicon, Linux x86-64, and Linux ARM64. Check the relevant download page for the matching archive.
   </Accordion>
-
-  <Accordion title="What operating systems does the desktop app support?">
-    The 360 desktop app currently supports:
-
-    - **Windows** — 64-bit (Windows 10 and above recommended)
-    - **Linux** — Ubuntu and Debian-based distributions
-
-    macOS support is not yet available. Check [GitHub Releases](https://github.com/360-By-360Digital/360/releases) for the latest downloads.
+  <Accordion title="Is there an Android app?">
+    Yes. The V.4.0 release includes an Android APK. The native app provides Home, Search, Mail, AI, and Apps tabs, plus a Games area with four touch-friendly bundled games. See the [Android installation guide](/downloads/android).
   </Accordion>
-
-  <Accordion title="How do I set 360 as my default search engine?">
-    You have a few options:
-
-    1. **Desktop app** -- Install the 360 desktop app for a dedicated search experience.
-    2. **Browser extension** -- Install the 360 browser extension to route searches through 360 on every new tab.
-    3. **Browser homepage** -- Set `https://360-search.com` as your homepage or new tab page and use the search bar directly.
+  <Accordion title="What is Orbit?">
+    Orbit is a separate desktop browser distributed with the V.4.0 release. It is not the same package as the 360 desktop application. See [Orbit downloads](/downloads/orbit).
   </Accordion>
-
-  <Accordion title="Is 360 free?">
-    Yes, completely free — no subscription, no premium tier, no ads. If you want to support the project, join the free [360 Patreon](https://www.patreon.com/c/360search). Membership is free and helps the team understand how large the 360 community is, which in turn helps with planning and development.
+  <Accordion title="What is 360 CLI?">
+    360 CLI is a terminal client for selected 360 services. It includes native terminal chat for public rooms, joined server channels, and direct messages. See [CLI installation](/downloads/cli).
   </Accordion>
-
-  <Accordion title="What version is 360 on?">
-    The current release is **Version 3.6.0**. You can find full changelogs and release notes for every version on the [360 GitHub Releases page](https://github.com/360-By-360Digital/360/releases).
+  <Accordion title="Does Search make me anonymous?">
+    No service can promise that. 360's page viewer can route supported requests through its viewing service, but 360 and other services involved in processing may still handle request information. Read the [privacy guide](/account/privacy).
   </Accordion>
-
-  <Accordion title="How do I report a bug or security issue?">
-    For general bugs, open an issue on [GitHub](https://github.com/360-By-360Digital/360) or email [help@360-search.com](mailto:help@360-search.com). For security vulnerabilities, please review the **Security Policy** on the GitHub repository before disclosing publicly, so the team has a chance to address the issue responsibly.
+  <Accordion title="Is 360 Chat end-to-end encrypted?">
+    No. Chat messages are encrypted in transit and at rest, but end-to-end encryption is not active. Do not treat Chat as a channel for secrets.
   </Accordion>
-
-  <Accordion title="Is the 360 chat safe?">
-    The 360 chat feature is moderated. The platform is recommended for **teens and above** — it is not designed or moderated for young children. Parents should exercise their own judgement and supervise younger users accordingly.
+  <Accordion title="Does 360Mail support encryption?">
+    360Mail provides client-side encryption for supported 360Mail-to-360Mail messages. External SMTP delivery paths do not provide the same end-to-end protection. Check the encryption status in the mail app before relying on it.
+  </Accordion>
+  <Accordion title="Does 360 sell my personal data or show targeted ads?">
+    360's published policy says it does not sell personal data or build advertising profiles. Some features still use external service providers to operate. See the full [Privacy Policy](https://360-search.com/privacypolicy).
+  </Accordion>
+  <Accordion title="Why does an AI response or model differ between requests?">
+    The available model catalog changes, and automatic selection or fallback may choose a different model depending on the request and provider availability. Verify important information independently.
+  </Accordion>
+  <Accordion title="Where are the old Aurora, DegreeSNS, and 360Canvas projects?">
+    These older projects are being sunset as part of the V4 transition. They are not described as active 360 4.0 apps in this guide.
+  </Accordion>
+  <Accordion title="How do I report a problem?">
+    Use the contact information on the [support page](/help/contact). For security issues, follow the repository's responsible-disclosure process rather than posting sensitive details publicly.
   </Accordion>
 </AccordionGroup>

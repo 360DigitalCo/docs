@@ -3,8 +3,8 @@
   "name": "360",
   "theme": "almond",
   "favicon": {
-    "light": "https://raw.githubusercontent.com/360DigitalCo/360/refs/heads/master/favicon-32x32.png",
-    "dark": "https://raw.githubusercontent.com/360DigitalCo/360/refs/heads/master/favicon-32x32.png"
+    "light": "https://raw.githubusercontent.com/360DigitalCo/360/refs/heads/4.0/favicon-32x32.png",
+    "dark": "https://raw.githubusercontent.com/360DigitalCo/360/refs/heads/4.0/favicon-32x32.png"
   },
   "colors": {
     "primary": "#6088b4",
@@ -23,51 +23,52 @@
         "tab": "Documentation",
         "groups": [
           {
-            "group": "Get Started",
-            "pages": [
-              "",
-              "quickstart",
-              "installation"
-            ]
+            "group": "Start Here",
+            "pages": ["", "quickstart", "installation"]
           },
           {
-            "group": "Core Features",
+            "group": "Core Experience",
             "pages": [
               "features/search",
               "features/ai-assistant",
+              "features/chat",
               "features/news",
-              "features/weather-stocks"
+              "features/weather",
+              "features/stocks",
+              "features/maps",
+              "features/notifications"
             ]
           },
           {
-            "group": "Tools & Apps",
+            "group": "Apps & Tools",
             "pages": [
               "tools/productivity-apps",
-              "tools/games",
+              "tools/notes-docs-tasks",
+              "tools/mail",
+              "tools/creative-apps",
+              "tools/meet",
+              "tools/other-apps",
               "tools/translator",
-              "tools/url-shortener"
+              "tools/url-shortener",
+              "tools/games",
+              "tools/cli"
             ]
           },
           {
             "group": "Customization",
             "pages": [
+              "customization/settings",
               "customization/themes",
-              "customization/settings"
+              "customization/zero-gravity"
             ]
           },
           {
             "group": "Account & Privacy",
-            "pages": [
-              "account/accounts",
-              "account/privacy"
-            ]
+            "pages": ["account/accounts", "account/privacy"]
           },
           {
             "group": "Help",
-            "pages": [
-              "help/faq",
-              "help/contact"
-            ]
+            "pages": ["help/faq", "help/contact"]
           }
         ]
       },
@@ -75,15 +76,20 @@
         "tab": "Downloads",
         "groups": [
           {
-            "group": "Desktop App",
+            "group": "360 Apps",
             "pages": [
+              "downloads/desktop",
               "downloads/windows",
-              "downloads/linux"
+              "downloads/macos",
+              "downloads/linux",
+              "downloads/android"
             ]
           },
           {
-            "group": "Browser Extension",
+            "group": "Other 360 Software",
             "pages": [
+              "downloads/orbit",
+              "downloads/cli",
               "downloads/extension"
             ]
           }
@@ -93,7 +99,10 @@
   },
   "footer": {
     "socials": {
-      "instagram": "https://instagram.com/@_360search"
+      "instagram": "https://instagram.com/_360search",
+      "youtube": "https://www.youtube.com/@360Search",
+      "x": "https://x.com/_360Search",
+      "github": "https://github.com/360DigitalCo/360"
     }
   }
 }

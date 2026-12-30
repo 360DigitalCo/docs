@@ -1,72 +1,67 @@
 ---
-title: "360 AI: Built-In Assistant With History and File Uploads"
-sidebarTitle: "AI Assistant"
-description: "360 AI is a built-in conversational assistant with conversation history, file uploads, and fast responses — no extra subscription needed."
+title: "Use the 360 AI workspace"
+sidebarTitle: "AI assistant"
+description: "Choose AI models, manage conversations, upload files, use research modes, and connect MCP tools."
 ---
 
-360 AI is a conversational assistant built directly into 360. No separate account, no API key, and no third-party subscription required. You will find it in the nav bar under **AI**, or by visiting [360-search.com/ai](https://360-search.com/ai) directly. It handles real tasks: answering questions, analyzing uploaded files, drafting content, and working through problems.
+360 AI is a conversational workspace inside 360. Use it to ask questions, draft and revise content, analyze uploaded files, research topics, and work with connected tools.
 
-## What 360 AI can do
+Open [360 AI](https://360-search.com/ai) from the navigation or visit the page directly.
 
-<CardGroup cols={2}>
-  <Card title="Conversation History" icon="clock-rotate-left">
-    Sign in to your 360 account and your chats are saved automatically in the sidebar. Pick up any previous conversation right where you left off.
-  </Card>
+## Start a conversation
 
-  <Card title="File Uploads" icon="file-arrow-up">
-    Upload a file and ask questions about it. 360 AI reads and analyzes the content so you don't have to copy-paste anything manually.
-  </Card>
+1. Open 360 AI.
+2. Select **New Chat** to start a separate conversation.
+3. Enter your request in the message composer.
+4. Add a file when you want the assistant to work with an attachment.
+5. Send the message and review the response.
 
-  <Card title="New Chat" icon="plus">
-    Start a fresh conversation at any time with the **New Chat** button, without losing your saved history.
-  </Card>
+Sign in when you want conversations saved to your account and available in your history.
 
-  <Card title="No Extra Subscriptions" icon="circle-check">
-    AI is fully included in 360. Nothing extra to sign up for or pay for.
-  </Card>
-</CardGroup>
+## Select a model
 
-## How to start a conversation
+The model picker loads a dynamic catalog of available models from multiple providers. Open the picker to search the catalog and choose a model. Provider availability, model names, capabilities, and access can change over time.
 
-<Steps>
-  <Step title="Open 360 AI">
-    Click **AI** in the nav bar, or go to [360-search.com/ai](https://360-search.com/ai).
-  </Step>
-  <Step title="Type your message">
-    Click into the input box at the bottom of the screen and type your question or prompt.
-  </Step>
-  <Step title="Send">
-    Press **Enter** or click the **Send** button. Your response appears in the chat area above.
-  </Step>
-</Steps>
+Use automatic selection when you do not want to choose a model yourself. Smart Fallback Selection can try another suitable model when the first choice is unavailable or fails to respond. Fallback does not guarantee that every request will complete, and the model that answers may differ from the one you initially selected.
 
-## Uploading a file
+Different models have different context limits and support for file inputs, tools, and other capabilities. Check the current model details in the picker.
 
-You can give 360 AI a document, image, or other file to work with — useful for summarizing reports, reviewing code, extracting information, or asking questions about content you can't easily type out.
+## Upload and analyze files
 
-<Steps>
-  <Step title="Click the attach button">
-    Click the **📎** (paperclip) button to the left of the input box.
-  </Step>
-  <Step title="Select your file">
-    Choose the file you want to upload from your device. A preview of the file name appears above the input row once it's ready.
-  </Step>
-  <Step title="Ask your question">
-    Type what you'd like to know about the file, then press **Send**. 360 AI will read the file and respond based on its contents.
-  </Step>
-  <Step title="Cancel if needed">
-    To remove an attached file before sending, click the **✕** next to the file preview.
-  </Step>
-</Steps>
+Use the attachment control next to the composer to select a supported file. When the file is ready, write a prompt describing the task.
 
-## Managing your conversations
+For example, you can ask the assistant to:
 
-Your saved conversations appear in the collapsible sidebar on the left side of the AI page. Hover over or click the sidebar to expand it and see your chat history.
+- Summarize a document.
+- Explain a section of code.
+- Compare information in a report.
+- Find particular information in a file.
+- Interpret a table or other structured content.
 
-- **Switch conversations** — click any saved chat in the sidebar to load it
-- **Start fresh** — click **New Chat** at the top of the sidebar to begin a new conversation without deleting your history
-- **Delete a conversation** — hover over a saved chat and click the **X** that appears to remove it
+The interface shows which files are selected before you send the message. Remove an attachment from the preview if you selected the wrong file. File types and size limits are controlled by the current uploader and may change.
 
-<Note>
-  Conversation history is saved to your 360 account when you are signed in. Sign in or sign up using the button in the top-right corner of the AI page to enable chat saving. Without an account, your current session chat is available until you navigate away.
-</Note>
+## Use research modes
+
+360 AI includes workflows for requests that need more than a single model response:
+
+- **Web Research** gathers and works with information from web sources.
+- **Scholar** provides a research-oriented workflow for academic material.
+- **Connected tools** exposes available integrations through the MCP tools interface.
+
+Research and connected tools can contact external services. A connected service may require its own authorization and may process the information needed to perform your request. Review each integration's permissions before connecting it.
+
+## Manage conversations
+
+Use the conversation sidebar to reopen saved chats, switch between conversations, and create a new one. When signed in, saved history is associated with your account. A conversation that is not saved to your account may not remain available after you leave the page.
+
+## Understand AI limitations
+
+- Model availability and provider behavior can change without a website update.
+- Some models do not support every file type or tool.
+- External model and research providers process requests under their own terms.
+- Automatic selection and fallback may change which model handles a request.
+- Generated output can be incomplete or incorrect. Verify important information using reliable sources.
+
+<Warning>
+  Do not upload passwords, access tokens, private keys, recovery codes, or other secrets. Treat generated content as an aid, not an authoritative decision-maker.
+</Warning>

@@ -1,92 +1,53 @@
 ---
-title: "Install 360 Search on Windows, Linux, or Your Browser"
-description: "Download and install the 360 Search desktop app for Windows or Linux, or add the browser extension to replace your new tab with 360."
+title: "Install and access 360"
 sidebarTitle: "Installation"
+description: "Choose the web app, desktop app, Android package, Orbit Browser, terminal client, or browser extension."
 ---
 
-360 Search is available on the web with no installation, and as a native desktop app for Windows and Linux. A browser extension lets you replace your new tab page with 360, and mobile support is on the way. Choose the platform that works best for you below.
+360 is available in several forms. The web app is the easiest way to start. Desktop and Android downloads provide dedicated clients, while Orbit and the CLI are separate 360 products.
 
-<Warning>
-  The GitHub Releases page for 360 includes both **stable** and **unstable** Windows builds. Always download the **stable** build for the most reliable experience. The unstable build is a testing release for developers and early testers.
-</Warning>
+## Choose a version
 
-<Tabs>
-  <Tab title="Web">
-    The fastest way to start using 360 is through your browser — no download or account required.
+<CardGroup cols={2}>
+  <Card title="Web app" icon="globe" href="https://360-search.com">
+    Open 360 in a modern browser. No installation is required.
+  </Card>
+  <Card title="Windows" icon="monitor" href="/downloads/windows">
+    Download the V.4.0 Windows desktop archive.
+  </Card>
+  <Card title="macOS" icon="laptop" href="/downloads/macos">
+    Choose the Apple Silicon or Intel build.
+  </Card>
+  <Card title="Linux" icon="terminal" href="/downloads/linux">
+    Choose the x86-64 or ARM64 desktop archive.
+  </Card>
+  <Card title="Android" icon="smartphone" href="/downloads/android">
+    Install the Android APK from the V.4.0 release.
+  </Card>
+  <Card title="Orbit Browser" icon="orbit" href="/downloads/orbit">
+    Download the separate Orbit browser for desktop.
+  </Card>
+  <Card title="360 CLI" icon="terminal-square" href="/downloads/cli">
+    Install the terminal client on supported Debian-based Linux systems.
+  </Card>
+  <Card title="Browser extension" icon="puzzle" href="/downloads/extension">
+    Load the 360 New Tab extension in Chrome.
+  </Card>
+</CardGroup>
 
-    **Steps:**
+## V.4.0 release packages
 
-    1. Open any browser and navigate to [360-search.com](https://360-search.com).
-    2. Start searching immediately. Every feature — Search, AI, Chat, News, Weather, Stocks, Translator, Games, and Apps — is available right away.
+The V.4.0 GitHub release contains the desktop archives, Android APK, and Orbit packages. The release page lists the available assets and their current release status.
 
-    The web app supports PWA installation. If your browser shows an install prompt in the address bar, you can add 360 to your desktop or home screen for a faster, distraction-free experience.
-  </Tab>
-  <Tab title="Windows">
-    The 360 desktop app for Windows gives you a dedicated, private search environment outside of any browser.
+- [Open the V.4.0 release](https://github.com/360DigitalCo/360/releases/tag/V.4.0)
+- [Open the live 360 downloads page](https://360-search.com/download)
 
-    **Requirements:** Windows 10 or later (64-bit recommended)
+Use the version-specific release link when following one of the installation guides below. Do not assume an older stable release contains the same packages.
 
-    **Steps:**
+## Progressive Web App
 
-    1. Go to the [360 Releases page](https://github.com/360-By-360Digital/360/releases) on GitHub.
-    2. Download **`360 Setup 3.6.0.exe`** and make sure you select the **stable** build.
-    3. Double-click the downloaded `.exe` file. The installer runs silently with no extra prompts.
-    4. 360 launches automatically once the installation is complete.
+You can install the 360 website as a Progressive Web App when your browser offers an install option. Open 360, use your browser's install control, and follow its prompts. PWA availability and wording differ between browsers and operating systems.
 
-    You will find 360 in your Start menu and on your desktop going forward.
-  </Tab>
-  <Tab title="Linux">
-    360 provides a native `.deb` package for Debian-based Linux distributions, including Ubuntu, Debian, Zorin OS, Linux Mint, and Pop!\_OS.
-
-    **Steps:**
-
-    1. Go to the [360 Releases page](https://github.com/360-By-360Digital/360/releases) on GitHub.
-    2. Download **`360-desktop_3.6.0_amd64.deb`**.
-    3. Open a terminal in the folder where you saved the file and run:
-
-    ```bash
-    sudo apt update
-    sudo dpkg -i 360-desktop_2.0.3_amd64.deb
-    ```
-
-    Alternatively, if you prefer a graphical double-click installer, install `gdebi` first and then open the `.deb` file with it:
-
-    ```bash
-    sudo apt install gdebi -y
-    ```
-
-    Once installed, you can launch 360 from your application menu like any other desktop app.
-  </Tab>
-  <Tab title="Extension">
-    The 360 browser extension replaces your new tab page with the full 360 interface, so every new tab you open becomes a private search and productivity hub.
-
-    **Supported browsers:** Chrome and all Chromium-based browsers (Brave, Edge, Opera, Vivaldi, etc.)
-
-    **Details:**
-
-    - Built on Manifest V3
-    - Replaces the new tab page with the full 360 experience
-    - Supports storage, bookmarks, history, side panel, and other browser APIs
-
-    **To install:**
-
-    1. Visit the Chrome Web Store (link coming soon) or load the extension manually from the [360 repository](https://github.com/360-By-360Digital/360).
-    2. Click **Add to Chrome** (or your browser's equivalent).
-    3. Open a new tab — you will see 360 immediately.
-
-    <Note>
-      The extension is currently available for Chrome-based browsers. Firefox and Safari support is not yet available.
-    </Note>
-  </Tab>
-  <Tab title="Mobile">
-    Mobile support is actively in development. Here is the current status:
-
-    **Android:**
-
-    360 for Android is coming soon through the **Samsung Galaxy Store**. An `.apk` file for sideloading is also periodically available in the [GitHub Releases](https://github.com/360-By-360Digital/360/releases) — check there for the latest build.
-
-    **iOS / Mac:**
-
-    Mac desktop and iOS support are on the roadmap but are not yet available. In the meantime, you can use 360 at [360-search.com](https://360-search.com) in any mobile browser, or install it as a PWA from Safari on iOS for a home-screen shortcut.
-  </Tab>
-</Tabs>
+<Note>
+  A PWA is the website installed through your browser. It is not the same package as the native desktop or Android app.
+</Note>

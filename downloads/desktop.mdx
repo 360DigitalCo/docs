@@ -1,0 +1,41 @@
+---
+title: "Use the 360 desktop app"
+sidebarTitle: "Desktop app"
+description: "Understand the 360 desktop app, its Tauri architecture, supported platforms, and update process."
+---
+
+The 360 desktop app gives you a dedicated window for the 360 platform. The V.4.0 desktop client is built with Tauri 2 and loads the 360 website in the operating system's native WebView.
+
+## How the desktop app works
+
+Unlike the earlier Electron packaging, the V.4.0 Tauri client does not bundle a separate Chromium browser with the app. It uses the WebView supplied by the operating system.
+
+This reduces the amount of browser runtime packaged with the installer and can lower the app's disk and memory overhead. The exact WebView implementation and available capabilities depend on the operating system.
+
+## Supported downloads
+
+- [Windows desktop package](/downloads/windows)
+- [macOS desktop packages](/downloads/macos)
+- [Linux desktop packages](/downloads/linux)
+
+The V.4.0 release contains separate archives for Windows, macOS Intel and Apple Silicon, and Linux x86-64 and ARM64.
+
+## First launch
+
+1. Download the archive for your operating system and processor.
+2. Extract it and follow the included installation instructions.
+3. Open 360.
+4. Sign in if you want to use account-backed features.
+5. Review any operating-system prompts for network access, permissions, or application verification.
+
+The desktop app loads the 360 website, so many features still require an internet connection and may use the same external providers as the web version.
+
+## Updates and troubleshooting
+
+Install updates using the package and instructions from the corresponding release. Do not remove local app data unless the update instructions require it.
+
+If the desktop app opens to a blank page or a feature fails to load, check your network connection and whether the same page works in a supported browser. A problem with a website feature or external service can also affect the desktop app.
+
+<Note>
+  The native desktop wrapper and the website are separate parts of the product. Some behaviors depend on the operating system's WebView and may differ from a full desktop browser.
+</Note>
